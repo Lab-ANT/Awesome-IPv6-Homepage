@@ -82,6 +82,9 @@ Topology Discovery focuses on the identification and reconstruction of connectiv
 ### <span id="fingerprint">Device Fingerprinting</span> 
 Device Fingerprinting is the process of constructing unique identifiers—capable of distinguishing device types, vendors, models, or system versions—by collecting and analyzing characteristic information exposed during network communication (e.g., protocol response behaviors, open port status, TLS certificates, HTTP headers, and Operating System signatures). This technology is widely applied in cybersecurity scenarios such as asset identification, anomaly detection, and threat attribution.
 
+- 6CAI: Efficient large-scale IPv6 cellular address identification [Paper](https://www.sciencedirect.com/science/article/abs/pii/S1389128626003245)
+<br> *Computer Networks, 2026* 
+
 - 6CNIS: An Efficient IPv6 Cellular Network Identification System [Paper](https://ieeexplore.ieee.org/abstract/document/11143525)
 <br> *IWQoS, 2025* 
 
@@ -102,6 +105,9 @@ Device Fingerprinting is the process of constructing unique identifiers—capabl
 
 ### <span id="traffic">Traffic Measurement and Analysis</span> 
 Traffic Analysis involves the capture, parsing, and modeling of data packets transmitted across a network to identify network behavioral characteristics. This field primarily covers efficient data acquisition and filtering mechanisms, Deep Packet Inspection (DPI) technologies, encrypted traffic identification methods, and high-efficiency traffic analysis approaches based on Compressed Sensing and data sketching structures.
+
+- Comprehensive Measurement of IPv6 Inbound Source Address Validation Deployment via Global Counter Side-Channel
+<br> *IEEE/ACM Transactions on Networking, 2026*
 
 - A Sketch Framework for Fast, Accurate and Fine-Grained Analysis of Application Traffic [Paper](https://lab-ant.github.io/Papers/2024/ASketch%20Framework%20for%20Fast,%20Accurate%20and%20Fine-Grained.pdf) | [Code](https://github.com/houchangsheng/AppSketch)
 <br> *The Computer Journal, 2023* 
